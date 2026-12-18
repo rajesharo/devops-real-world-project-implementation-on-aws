@@ -32,7 +32,7 @@ spec:
           image: "public.ecr.aws/aws-containers/retail-store-sample-catalog:1.0.0"
           imagePullPolicy: IfNotPresent
           ports:
-            - name: http
+            - name: http  
               containerPort: 8080
               protocol: TCP
           readinessProbe:

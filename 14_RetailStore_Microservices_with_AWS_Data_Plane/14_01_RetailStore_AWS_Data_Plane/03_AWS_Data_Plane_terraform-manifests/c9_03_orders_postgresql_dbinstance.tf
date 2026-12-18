@@ -2,7 +2,7 @@
 resource "aws_db_instance" "orders_postgres" {
   identifier              = "orders-postgres-db"
   engine                  = "postgres"
-  engine_version          = "17.6"
+  engine_version          = "17.12"
   instance_class          = "db.t4g.micro"
   allocated_storage       = 20
   max_allocated_storage   = 100
